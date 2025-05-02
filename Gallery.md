@@ -1,24 +1,48 @@
-![c_dark](https://github.com/user-attachments/assets/fef25dfb-eddb-4736-9367-ff7f92754563)
-![c_light](https://github.com/user-attachments/assets/4566cb57-20cf-4d0a-a780-afbf69a3ffa1)
-![css_dark](https://github.com/user-attachments/assets/c7684c42-c9b5-4ec9-a882-97c238bfd9b2)
-![css_light](https://github.com/user-attachments/assets/28cc4976-d232-4d52-abc6-9c53cabad1ea)
-![go_dark](https://github.com/user-attachments/assets/6df65a9e-0b98-4a43-857f-13651e2e4fa8)
-![go_light](https://github.com/user-attachments/assets/a6c52b8f-0714-4616-9e78-fd8cf06d8bec)
-![html_dark](https://github.com/user-attachments/assets/690cfc98-6c45-4abf-a204-411a214aff0c)
-![html_light](https://github.com/user-attachments/assets/6cb61350-b130-4205-b03a-52de2cc5b934)
-![lua_dark](https://github.com/user-attachments/assets/f50e2659-d420-45ce-8709-bbb28bf3ff34)
-![lua_light](https://github.com/user-attachments/assets/cdede1c7-80dd-4e76-a89a-45a8d4844972)
-![markdown_dark](https://github.com/user-attachments/assets/e2945615-6f01-4608-8581-57d0a75a5b32)
-![markdown_light](https://github.com/user-attachments/assets/99992771-d5d0-48c3-89dd-02b8953f1129)
-![python_dark](https://github.com/user-attachments/assets/f45beb33-7699-43c6-b631-5f52e33177b3)
-![python_light](https://github.com/user-attachments/assets/766b9df9-30a5-4019-90fd-dc1f641ca9b0)
-![rust_dark](https://github.com/user-attachments/assets/9e0339a5-ae71-436a-be85-7b351262bd19)
-![rust_light](https://github.com/user-attachments/assets/73fd20aa-b6b8-41d6-ab83-2b2eaacb56a6)
-![toml_dark](https://github.com/user-attachments/assets/f9675d1e-c871-45ff-a33c-ff910511d89a)
-![toml_light](https://github.com/user-attachments/assets/87246483-c407-4b80-bb78-c54da92ff726)
-![typescript_dark](https://github.com/user-attachments/assets/0fff0aee-fad0-4ba4-8d91-6f417385304d)
-![typescript_light](https://github.com/user-attachments/assets/fa426303-b66b-4221-8bf9-83d5517067fc)
-![typescriptreact_dark](https://github.com/user-attachments/assets/23c591fd-6c14-46e4-965f-1a5dba712d0f)
-![typescriptreact_light](https://github.com/user-attachments/assets/cdafa72b-33bd-414e-829d-592cd9ff4150)
-![vim_dark](https://github.com/user-attachments/assets/5ee2331d-7563-4d1b-a969-6ee9e6cb8634)
-![vim_light](https://github.com/user-attachments/assets/ada0a650-3db6-4a31-8c49-623bf15cae7b)
+## C
+![c_dark](https://github.com/user-attachments/assets/1ded894a-7665-4223-b359-8aa062898478)
+![c_light](https://github.com/user-attachments/assets/e58dc749-41ac-4058-8977-170ab094b8f3)
+
+## CSS
+![css_dark](https://github.com/user-attachments/assets/44987f04-59cb-400d-9213-9c7abc358c10)
+![css_light](https://github.com/user-attachments/assets/6e95a1d0-19c4-4fe0-98b1-db96e27ede03)
+
+## Go
+![go_dark](https://github.com/user-attachments/assets/98eb4b21-d5da-4225-a2d2-3ee0f899e5ab)
+![go_light](https://github.com/user-attachments/assets/dd014c22-dfd3-44fe-ab18-5339b110e420)
+
+## HTML
+![html_dark](https://github.com/user-attachments/assets/4b251065-2c4e-47de-829e-97603f89de44)
+![html_light](https://github.com/user-attachments/assets/af06dc94-10b5-485c-bf8c-4cf10d22bb97)
+
+## Lua
+![lua_dark](https://github.com/user-attachments/assets/e4672f49-853a-4640-a075-1588a7d0b18b)
+![lua_light](https://github.com/user-attachments/assets/117a6d73-2d0b-4308-92a9-3fe9608d55ef)
+
+## Markdown
+![markdown_dark](https://github.com/user-attachments/assets/9cefa9a7-7001-4b70-801f-bce76edd1ef5)
+![markdown_light](https://github.com/user-attachments/assets/8fba2fd8-0ae9-41b0-b58e-b27991215fb7)
+
+## Python
+![python_dark](https://github.com/user-attachments/assets/2cb02e90-8589-48d2-bdaa-8b7c3894913c)
+![python_light](https://github.com/user-attachments/assets/fe951a68-255a-4e4f-8994-14290609d916)
+
+## Rust
+![rust_dark](https://github.com/user-attachments/assets/2078a439-f131-4912-91c0-6f57d3ce005a)
+![rust_light](https://github.com/user-attachments/assets/6b8f207f-8f57-45ea-a414-cc97dbc656e1)
+
+## TOML
+![toml_dark](https://github.com/user-attachments/assets/cb6595fc-e2f3-48d0-a0f3-d25ba716be55)
+![toml_light](https://github.com/user-attachments/assets/491ec22f-ee74-4504-9626-e67923403a78)
+
+## TypeScript
+![typescript_dark](https://github.com/user-attachments/assets/b160aeff-1f02-4ade-85df-d075851d9bd3)
+![typescript_light](https://github.com/user-attachments/assets/0e943f06-456c-4699-8e50-91fed216c01b)
+
+## TypeScript React
+![typescriptreact_dark](https://github.com/user-attachments/assets/0d677024-ff81-48f4-af1f-303140701000)
+![typescriptreact_light](https://github.com/user-attachments/assets/2e6ff6f6-26b1-4e40-8e73-44dae3afc936)
+
+## Vim
+![vim_dark](https://github.com/user-attachments/assets/8e380700-1222-4b23-be35-d179c97e942f)
+![vim_light](https://github.com/user-attachments/assets/eaa20c77-e188-4976-83da-074af4ee6a14)
+
