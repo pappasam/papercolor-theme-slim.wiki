@@ -1,4 +1,4 @@
-Note: this gallery may be out of date with the latest main. It is updated periodically, and only if significant changes are deployed.
+Note: this gallery may be slightly out of date with the latest main. It is updated periodically, and only if significant changes are deployed.
 
 ## C
 ![c_dark](https://github.com/user-attachments/assets/1ded894a-7665-4223-b359-8aa062898478)
