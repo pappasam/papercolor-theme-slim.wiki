@@ -1,3 +1,5 @@
+Note: this gallery may be out of date with the latest main. It is updated periodically, and only if significant changes are deployed.
+
 ## C
 ![c_dark](https://github.com/user-attachments/assets/1ded894a-7665-4223-b359-8aa062898478)
 ![c_light](https://github.com/user-attachments/assets/e58dc749-41ac-4058-8977-170ab094b8f3)
