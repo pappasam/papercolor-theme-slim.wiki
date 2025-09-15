@@ -1,50 +1,26 @@
-Note: this gallery may be slightly out of date with the latest main. It is updated periodically, and only if significant changes are deployed.
+## Notes
 
-## C
-![c_dark](https://github.com/user-attachments/assets/1ded894a-7665-4223-b359-8aa062898478)
-![c_light](https://github.com/user-attachments/assets/e58dc749-41ac-4058-8977-170ab094b8f3)
+This gallery contains screenshots of code files from different programming languages. While papercolor-theme-slim supports any programming language, this sample gallery should give you an idea of what experience a user of this colorscheme is signing up for. The following languages have an explicit example; I'm happy to add more: `c`, `css`, `go`, `html`, `python`, `rust`, `toml`, `typescript`, `typescriptreact`, and `vim`.
 
-## CSS
-![css_dark](https://github.com/user-attachments/assets/44987f04-59cb-400d-9213-9c7abc358c10)
-![css_light](https://github.com/user-attachments/assets/6e95a1d0-19c4-4fe0-98b1-db96e27ede03)
+## Screenshots
 
-## Go
-![go_dark](https://github.com/user-attachments/assets/98eb4b21-d5da-4225-a2d2-3ee0f899e5ab)
-![go_light](https://github.com/user-attachments/assets/dd014c22-dfd3-44fe-ab18-5339b110e420)
-
-## HTML
-![html_dark](https://github.com/user-attachments/assets/4b251065-2c4e-47de-829e-97603f89de44)
-![html_light](https://github.com/user-attachments/assets/af06dc94-10b5-485c-bf8c-4cf10d22bb97)
-
-## Lua
-![lua_dark](https://github.com/user-attachments/assets/e4672f49-853a-4640-a075-1588a7d0b18b)
-![lua_light](https://github.com/user-attachments/assets/117a6d73-2d0b-4308-92a9-3fe9608d55ef)
-
-## Markdown
-![markdown_dark](https://github.com/user-attachments/assets/9cefa9a7-7001-4b70-801f-bce76edd1ef5)
-![markdown_light](https://github.com/user-attachments/assets/8fba2fd8-0ae9-41b0-b58e-b27991215fb7)
-
-## Python
-![python_dark](https://github.com/user-attachments/assets/2cb02e90-8589-48d2-bdaa-8b7c3894913c)
-![python_light](https://github.com/user-attachments/assets/fe951a68-255a-4e4f-8994-14290609d916)
-
-## Rust
-![rust_dark](https://github.com/user-attachments/assets/2078a439-f131-4912-91c0-6f57d3ce005a)
-![rust_light](https://github.com/user-attachments/assets/6b8f207f-8f57-45ea-a414-cc97dbc656e1)
-
-## TOML
-![toml_dark](https://github.com/user-attachments/assets/cb6595fc-e2f3-48d0-a0f3-d25ba716be55)
-![toml_light](https://github.com/user-attachments/assets/491ec22f-ee74-4504-9626-e67923403a78)
-
-## TypeScript
-![typescript_dark](https://github.com/user-attachments/assets/b160aeff-1f02-4ade-85df-d075851d9bd3)
-![typescript_light](https://github.com/user-attachments/assets/0e943f06-456c-4699-8e50-91fed216c01b)
-
-## TypeScript React
-![typescriptreact_dark](https://github.com/user-attachments/assets/0d677024-ff81-48f4-af1f-303140701000)
-![typescriptreact_light](https://github.com/user-attachments/assets/2e6ff6f6-26b1-4e40-8e73-44dae3afc936)
-
-## Vim
-![vim_dark](https://github.com/user-attachments/assets/8e380700-1222-4b23-be35-d179c97e942f)
-![vim_light](https://github.com/user-attachments/assets/eaa20c77-e188-4976-83da-074af4ee6a14)
-
+<img width="960" height="1123" alt="c_dark" src="https://github.com/user-attachments/assets/385a7a94-7df8-46f8-9c7e-c6baa18fccec" />
+<img width="960" height="1123" alt="c_light" src="https://github.com/user-attachments/assets/6039cca7-c2fe-4b9f-96d5-478998cd51a6" />
+<img width="960" height="1123" alt="css_dark" src="https://github.com/user-attachments/assets/9fa3fd7d-3efc-47f4-8899-bb5aa3eb8c1a" />
+<img width="960" height="1123" alt="css_light" src="https://github.com/user-attachments/assets/dd194929-8eb9-4940-84a8-b3eaca970fc0" />
+<img width="960" height="1123" alt="go_dark" src="https://github.com/user-attachments/assets/c945c782-695f-4ed3-a8cc-8ecde6520fbf" />
+<img width="960" height="1123" alt="go_light" src="https://github.com/user-attachments/assets/77ea3598-b6d0-4c80-bb8c-4aa2b1e5cc98" />
+<img width="960" height="1123" alt="html_dark" src="https://github.com/user-attachments/assets/bcabdffe-a228-4c2b-9dc6-4fb32f350f58" />
+<img width="960" height="1123" alt="html_light" src="https://github.com/user-attachments/assets/d34c2c55-9878-45e9-845d-97daf63a67d0" />
+<img width="960" height="1123" alt="python_dark" src="https://github.com/user-attachments/assets/1d4ae4b5-5879-4446-b8ab-ac88ab9bf2b9" />
+<img width="960" height="1123" alt="python_light" src="https://github.com/user-attachments/assets/bf850111-51e3-4cd6-93cc-f328b03f2575" />
+<img width="960" height="1123" alt="rust_dark" src="https://github.com/user-attachments/assets/4752121a-ce59-4a92-a288-e3d82fff1bfc" />
+<img width="960" height="1123" alt="rust_light" src="https://github.com/user-attachments/assets/41164da6-2031-40bf-a671-002cdfc7a978" />
+<img width="960" height="1123" alt="toml_dark" src="https://github.com/user-attachments/assets/24897df6-cdab-45c8-be91-774b6c373c16" />
+<img width="960" height="1123" alt="toml_light" src="https://github.com/user-attachments/assets/768f478a-9943-4795-9ad4-7ffa5313cfa6" />
+<img width="960" height="1123" alt="typescript_dark" src="https://github.com/user-attachments/assets/cb8e82d2-e22a-4676-9b87-c80afc0d4a72" />
+<img width="960" height="1123" alt="typescript_light" src="https://github.com/user-attachments/assets/9ab88e1e-d298-434f-80ba-924153264de4" />
+<img width="960" height="1123" alt="typescriptreact_dark" src="https://github.com/user-attachments/assets/1949f1fd-f4d7-479c-9846-51fb7e4d250e" />
+<img width="960" height="1123" alt="typescriptreact_light" src="https://github.com/user-attachments/assets/11b985b9-2b10-478f-91b5-02f795c8a75b" />
+<img width="960" height="1123" alt="vim_dark" src="https://github.com/user-attachments/assets/d33ebef6-d9c9-4b6a-a217-c68acdc5f6d1" />
+<img width="960" height="1123" alt="vim_light" src="https://github.com/user-attachments/assets/32f5fa21-84f5-45fb-a771-46ad543eda3d" />
